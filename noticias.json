@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-11-28T11:11:21.524008+00:00",
+ "actualizado": "2026-11-28T19:22:56.240609+00:00",
  "noticias": [
+  {
+   "titulo": "Primera tormenta invernal intensificará lluvias en Oaxaca y Veracruz; prevén efectos en la Cuenca del Papaloapan",
+   "resumen": "➡️ El Servicio Meteorológico Nacional pronostica precipitaciones intensas en territorio oaxaqueño y fuertes en Veracruz, con riesgo de inundaciones y crecida de ríos y arroyos. ➡️ Persistirán las baja ...",
+   "fuente": "El Piñero",
+   "fecha": "2026-11-28T07:44:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.elpinero.mx/primera-tormenta-invernal-intensificara-lluvias-en-oaxaca-y-veracruz-preven-efectos-en-la-cuenca-del-papaloapan/",
+   "imagen": "http://www.bing.com/th?id=ONUT.jIAbD_qjDnKjMyI_Hea-Ew&pid=News"
+  },
+  {
+   "titulo": "Vuelca autobús de la línea AU en carretera de Tlacotalpan; reportan lesionados",
+   "resumen": "De la RedacciónEl Buen Tono Tlacotalpan, Ver.- Un autobús de pasajeros de la línea AU volcó la noche del viernes sobre la carretera Buena Vista-Tuxtepec, a la altura del municipio de Tlacotalpan, ...",
+   "fuente": "El Buen Tono",
+   "fecha": "2026-11-28T05:04:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.elbuentono.com.mx/vuelca-autobus-de-la-linea-au-en-carretera-de-tlacotalpan-reportan-lesionados/",
+   "imagen": "https://www.elbuentono.com.mx/wp-content/uploads/2026/11/TLA.png"
+  },
   {
    "titulo": "Detienen en Boca del Río a “Pepe Chiunti”, excandidato de Movimiento Ciudadano por Cosamaloapan",
    "resumen": "El exaspirante a la alcaldía fue detenido en Boca del Río el 23 de noviembre; quedó a disposición del Ministerio Público en la Fiscalía General de la República ...",
@@ -342,24 +360,6 @@
    "categoria": "Seguridad",
    "url": "https://www.elpinero.mx/denuncian-asaltos-y-presunta-complicidad-policial-en-la-autopista-cosamaloapan-acayucan-veracruz/",
    "imagen": "http://www.bing.com/th?id=ONUT.P87oEQY8mqeFpZ3B7SIe5g&pid=News"
-  },
-  {
-   "titulo": "Lluvias fuertes y vientos de hasta 80 km/h sacudirán Oaxaca y Veracruz; la Cuenca del Papaloapan, entre las regiones más afectadas",
-   "resumen": "➡️ La Cuenca del Papaloapan se encuentra entre las regiones con pronóstico de precipitaciones importantes, mientras que en Veracruz persiste el riesgo de encharcamientos, crecidas de arroyos y afectac ...",
-   "fuente": "El Piñero",
-   "fecha": "2026-11-19T09:54:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.elpinero.mx/lluvias-fuertes-y-vientos-de-hasta-80-km-h-sacudiran-oaxaca-y-veracruz-la-cuenca-del-papaloapan-entre-las-regiones-mas-afectadas/",
-   "imagen": "http://www.bing.com/th?id=ONUT.KnSAzFsRGKqzCYmqJ1mh8g&pid=News"
-  },
-  {
-   "titulo": "El río Papaloapan; el gigante veracruzano donde la marea puede hacer que el agua avance en sentido contrario",
-   "resumen": "Tlacotalpan, Ver.- En Veracruz existe un fenómeno natural que puede parecer contrario a las leyes de la naturaleza; un río cuyas corrientes pueden cambiar de dirección por efecto de las mareas.Se trat ...",
-   "fuente": "cambiodigitalnoticias",
-   "fecha": "2026-11-19T00:36:00+00:00",
-   "categoria": "Región",
-   "url": "https://cambiodigitalnoticias.com/el-rio-papaloapan-el-gigante-veracruzano-donde-la-marea-puede-hacer-que-el-agua-avance-en-sentido-contrario/",
-   "imagen": "http://www.bing.com/th?id=ONUT.GCYKqUF9FR6iAciHyb39Wg&pid=News"
   }
  ]
 }
