@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-04T14:09:37.103055+00:00",
+ "actualizado": "2026-12-04T22:15:23.129373+00:00",
  "noticias": [
+  {
+   "titulo": "Vaguada y entrada de humedad provocarán lluvias en Oaxaca y Veracruz; Cuenca del Papaloapan con posibilidad de precipitaciones",
+   "resumen": "➡️ El ingreso de humedad procedente del océano Pacífico, golfo de México y mar Caribe, en combinación con una vaguada en altura, favorecerá las precipitaciones en el sureste mexicano. ➡️ Los frentes f ...",
+   "fuente": "El Piñero",
+   "fecha": "2026-12-04T09:32:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.elpinero.mx/vaguada-y-entrada-de-humedad-provocaran-lluvias-en-oaxaca-y-veracruz-cuenca-del-papaloapan-con-posibilidad-de-precipitaciones/",
+   "imagen": "http://www.bing.com/th?id=ONUT.-arcm9FGbpQhWudKUXS8pA&pid=News"
+  },
   {
    "titulo": "Prevén lluvias en Oaxaca, Veracruz y la Cuenca del Papaloapan mientras avanzan nuevos frentes fríos en México",
    "resumen": "➡️ El ingreso de humedad del océano Pacífico, golfo de México y mar Caribe favorecerá la formación de nubosidad y precipitaciones en el sur y sureste del país. ➡️ El sistema frontal número 10 afecta a ...",
@@ -351,15 +360,6 @@
    "categoria": "Región",
    "url": "https://imagendeveracruz.mx/veracruz/gobierno-estatal-activa-alerta-por-norte-en-veracruz-con-rachas-de-hasta-100-kmh-en-la-zona-conurbada-hoy-25-de-noviembre-20261125-0078.html",
    "imagen": "http://www.bing.com/th?id=ONUT.g-yP52jcMwDqOwNys8Haqg&pid=News"
-  },
-  {
-   "titulo": "Un árbol de más de seis metros cae y bloquea la circulación en Hacienda Sotavento, Veracruz",
-   "resumen": "La caída ocurrió en el circuito Laguna de Alvarado, cerca de Papaloapan Poniente, y obstruyó el paso en ambos sentidos.",
-   "fuente": "Imagen de Veracruz",
-   "fecha": "2026-11-25T12:12:00+00:00",
-   "categoria": "Región",
-   "url": "https://imagendeveracruz.mx/policiaca/un-arbol-de-mas-de-seis-metros-cae-y-bloquea-la-circulacion-en-hacienda-sotavento-veracruz-20261125-0069.html",
-   "imagen": ""
   }
  ]
 }
