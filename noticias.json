@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-05T14:56:41.559922+00:00",
+ "actualizado": "2026-12-05T22:07:50.681421+00:00",
  "noticias": [
+  {
+   "titulo": "Frente frío 11 modifica condiciones meteorológicas en Oaxaca y Veracruz; Papaloapan tendrá amaneceres frescos y lluvias aisladas",
+   "resumen": "➡️ La Cuenca del Papaloapan, bajo vigilancia por cambios de temperatura y humedad: para este sábado se pronostica una temperatura de entre 17 y 29 grados Celsius en la región oaxaqueña, con posibilida ...",
+   "fuente": "El Piñero",
+   "fecha": "2026-12-05T09:13:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.elpinero.mx/frente-frio-11-modifica-condiciones-meteorologicas-en-oaxaca-y-veracruz-papaloapan-tendra-amaneceres-frescos-y-lluvias-aisladas/",
+   "imagen": "http://www.bing.com/th?id=ONUT.4xs7-LNOB3kOZ_geU32vsA&pid=News"
+  },
   {
    "titulo": "Vaguada y entrada de humedad provocarán lluvias en Oaxaca y Veracruz; Cuenca del Papaloapan con posibilidad de precipitaciones",
    "resumen": "➡️ El ingreso de humedad procedente del océano Pacífico, golfo de México y mar Caribe, en combinación con una vaguada en altura, favorecerá las precipitaciones en el sureste mexicano. ➡️ Los frentes f ...",
@@ -351,15 +360,6 @@
    "categoria": "Región",
    "url": "https://www.meganoticias.mx/tuxpan/noticia/mantiene-alerta-gris-por-frente-fr%C3%ADo-8-en-veracruz/792239",
    "imagen": "http://www.bing.com/th?id=ONUT.q_QyoxC2dbjRG_NBbjBsuA&pid=News"
-  },
-  {
-   "titulo": "Gobierno estatal activa alerta por norte en Veracruz con rachas de hasta 100 km/h en la zona conurbada HOY 25 de noviembre",
-   "resumen": "Protección Civil advirtió que el evento de norte afectará la costa y la llanura central, incluida la región Veracruz-Boca del Río.",
-   "fuente": "Imagen de Veracruz",
-   "fecha": "2026-11-25T13:26:00+00:00",
-   "categoria": "Región",
-   "url": "https://imagendeveracruz.mx/veracruz/gobierno-estatal-activa-alerta-por-norte-en-veracruz-con-rachas-de-hasta-100-kmh-en-la-zona-conurbada-hoy-25-de-noviembre-20261125-0078.html",
-   "imagen": "http://www.bing.com/th?id=ONUT.g-yP52jcMwDqOwNys8Haqg&pid=News"
   }
  ]
 }
