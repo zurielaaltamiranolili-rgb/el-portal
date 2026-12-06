@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T22:07:50.681421+00:00",
+ "actualizado": "2026-12-06T04:58:38.760107+00:00",
  "noticias": [
   {
    "titulo": "Frente frío 11 modifica condiciones meteorológicas en Oaxaca y Veracruz; Papaloapan tendrá amaneceres frescos y lluvias aisladas",
@@ -36,6 +36,15 @@
    "categoria": "Seguridad",
    "url": "https://cambiodigitalnoticias.com/anuncia-el-sat-ultimas-jornadas-moviles-de-2026-en-la-cuenca-del-papaloapan-%f0%9f%93%b9/",
    "imagen": "http://www.bing.com/th?id=ONUT.dl0X8IFSG9audiRK3JbVWQ&pid=News"
+  },
+  {
+   "titulo": "EN VIVO | Sigue la comparecencia de Rocío Nahle ante el Congreso de Veracruz hoy 03 de diciembre",
+   "resumen": "Este jueves Rocío Nahle García, se presenta ante las y los diputados de la LXVII Legislatura en el H. Congreso ...",
+   "fuente": "Imagen del Golfo",
+   "fecha": "2026-12-03T07:14:00+00:00",
+   "categoria": "Región",
+   "url": "https://imagendelgolfo.mx/liveblogs/en-vivo--sigue-la-comparecencia-de-rocio-nahle-ante-el-congreso-de-veracruz-hoy-03-de-diciembre-lb202612030003.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.qaMggGi2GoROTanU7JLCJw&pid=News"
   },
   {
    "titulo": "Verano de amor",
@@ -351,15 +360,6 @@
    "categoria": "Región",
    "url": "https://www.politicaaldia.com/vercolumna.php?id=127823",
    "imagen": "http://www.bing.com/th?id=ONUT.kUlFwBhM-oUGiFxviAcmqw&pid=News"
-  },
-  {
-   "titulo": "Mantiene Alerta Gris por Frente Frío 8 en Veracruz",
-   "resumen": "Las bajas temperaturas continúan en Veracruz por los efectos del Frente Frío número 8. Huayacocotla registró la temperatura mínima más baja de la ...",
-   "fuente": "MEGANOTICIAS",
-   "fecha": "2026-11-25T14:53:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.meganoticias.mx/tuxpan/noticia/mantiene-alerta-gris-por-frente-fr%C3%ADo-8-en-veracruz/792239",
-   "imagen": "http://www.bing.com/th?id=ONUT.q_QyoxC2dbjRG_NBbjBsuA&pid=News"
   }
  ]
 }
