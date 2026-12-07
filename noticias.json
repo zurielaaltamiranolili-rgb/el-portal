@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-07T05:23:10.295046+00:00",
+ "actualizado": "2026-12-07T17:57:32.164765+00:00",
  "noticias": [
+  {
+   "titulo": "Doble evento de Norte en Veracruz: pronostican rachas de hasta 90 km/h esta semana",
+   "resumen": "Boca del Río | Este lunes se registra el paso del Frente Frío número 11 y de un canal de baja presión sobre aguas del Golfo de México. ...",
+   "fuente": "xeu noticias",
+   "fecha": "2026-12-06T23:27:00+00:00",
+   "categoria": "Región",
+   "url": "https://xeu.mx/boca-del-rio/1442856/doble-evento-de-norte-en-veracruz-pronostican-rachas-de-hasta-90-kmh-esta-semana",
+   "imagen": "http://www.bing.com/th?id=ONUT.1fXHEX0P81R87f8qAZXWaQ&pid=News"
+  },
   {
    "titulo": "Frente frío 11 llega a Veracruz: habrá dos eventos de Norte y descenso de temperatura",
    "resumen": "Boca del Río | Este domingo 6 de diciembre se espera ambiente cálido en la zona conurbada Veracruz-Boca del Río; sin embargo, en las pr ...",
@@ -351,15 +360,6 @@
    "categoria": "Región",
    "url": "https://imagendeveracruz.mx/policiaca/arbol-cae-sobre-el-techo-de-una-vivienda-en-cosamaloapan-por-efectos-del-frente-frio-8-20261125-0106.html",
    "imagen": "http://www.bing.com/th?id=ONUT.MVT8oLyAbr1HbbAHCOJP-w&pid=News"
-  },
-  {
-   "titulo": "Frente frío 8 deja caos en Veracruz: emiten alerta gris por vientos, heladas y afectaciones",
-   "resumen": "Protección Civil reporta afectaciones en la zona metropolitana y un camión volcado al borde del puente de Alvarado.",
-   "fuente": "Telediario México on MSN",
-   "fecha": "2026-11-25T17:02:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.msn.com/es-mx/noticias/otras/frente-fr%C3%ADo-8-deja-caos-en-veracruz-emiten-alerta-gris-por-vientos-heladas-y-afectaciones/ar-AA2ieSSW",
-   "imagen": "http://www.bing.com/th?id=ONUT.jtorFci63nxQWae3OO9mmA&pid=News"
   }
  ]
 }
