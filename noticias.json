@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-07T17:57:32.164765+00:00",
+ "actualizado": "2026-12-08T05:58:02.673877+00:00",
  "noticias": [
+  {
+   "titulo": "Frente frío 11 llega a Veracruz",
+   "resumen": "El Diario de Tuxpan – noticias del Estado, nacionales, policíacas y opinión desde Tuxpan, Veracruz. Un periódico del Grupo Editorial Sánchez. Sección Estado.",
+   "fuente": "El Heraldo de Tuxpan",
+   "fecha": "2026-12-07T09:55:00+00:00",
+   "categoria": "Seguridad",
+   "url": "https://elheraldodetuxpan.com.mx/estado/168483-frente-frio-11-llega-a-veracruz.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.pmLjhhl_MIhrO0GOXqsWYA&pid=News"
+  },
   {
    "titulo": "Doble evento de Norte en Veracruz: pronostican rachas de hasta 90 km/h esta semana",
    "resumen": "Boca del Río | Este lunes se registra el paso del Frente Frío número 11 y de un canal de baja presión sobre aguas del Golfo de México. ...",
@@ -351,15 +360,6 @@
    "categoria": "Seguridad",
    "url": "https://imagendeveracruz.mx/policiaca/cae-parte-de-la-fachada-del-antiguo-cine-rio-en-cosamaloapan-bomberos-acordonan-la-zona-20261125-0111.html",
    "imagen": "http://www.bing.com/th?id=ONUT._JnldnsQGuoIrl8fLYDJYA&pid=News"
-  },
-  {
-   "titulo": "Árbol cae sobre el techo de una vivienda en Cosamaloapan por efectos del frente frío 8",
-   "resumen": "Bomberos acudieron a la colonia Centro para retirar el tronco y las ramas que cayeron sobre un techo de lámina; no se reportaron personas lesionadas.",
-   "fuente": "Imagen de Veracruz",
-   "fecha": "2026-11-25T17:36:00+00:00",
-   "categoria": "Región",
-   "url": "https://imagendeveracruz.mx/policiaca/arbol-cae-sobre-el-techo-de-una-vivienda-en-cosamaloapan-por-efectos-del-frente-frio-8-20261125-0106.html",
-   "imagen": "http://www.bing.com/th?id=ONUT.MVT8oLyAbr1HbbAHCOJP-w&pid=News"
   }
  ]
 }
