@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-08T17:43:28.798212+00:00",
+ "actualizado": "2026-12-09T03:05:32.733206+00:00",
  "noticias": [
+  {
+   "titulo": "Motociclista sufre fuerte golpe en la cabeza tras chocar contra un Chevy en Cosamaloapan",
+   "resumen": "Un hombre de 46 años resultó con traumatismo craneoencefálico moderado tras impactar su motocicleta por alcance contra un automóvil particular en el cruce de la avenida Independencia y la calle Ruiz ...",
+   "fuente": "Imagen de Veracruz",
+   "fecha": "2026-12-08T13:39:00+00:00",
+   "categoria": "Región",
+   "url": "https://imagendeveracruz.mx/policiaca/motociclista-sufre-fuerte-golpe-en-la-cabeza-tras-chocar-contra-un-chevy-en-cosamaloapan-20261208-0058.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.iAzSipTTumnO9JjIVBO31Q&pid=News"
+  },
+  {
+   "titulo": "Frente frío 11 golpeará a Oaxaca y Veracruz con lluvias intensas; en alerta la Cuenca del Papaloapan",
+   "resumen": "➡️ La interacción del sistema frontal con un canal de baja presión favorecerá precipitaciones que podrían incrementar los niveles de ríos y arroyos, así como provocar inundaciones y deslaves. ➡️ La ma ...",
+   "fuente": "El Piñero",
+   "fecha": "2026-12-08T09:37:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.elpinero.mx/frente-frio-11-golpeara-a-oaxaca-y-veracruz-con-lluvias-intensas-en-alerta-la-cuenca-del-papaloapan/",
+   "imagen": "http://www.bing.com/th?id=ONUT.yvww3OPkUMjER9MCYE5DrQ&pid=News"
+  },
+  {
+   "titulo": "¿Qué hacer antes de Navidad? Desde Veracruz saldrá un tour para vivir estas tradiciones",
+   "resumen": "Veracruz Puerto | Para conocer las tradiciones decembrinas, la riqueza histórica y religiosa de los pueblos veracruzanos, la Pastoral de T ...",
+   "fuente": "xeu noticias",
+   "fecha": "2026-12-08T08:16:00+00:00",
+   "categoria": "Cultura",
+   "url": "https://xeu.mx/veracruz/1443052/que-hacer-antes-de-navidad-desde-veracruz-saldra-un-tour-para-vivir-estas-tradiciones",
+   "imagen": "http://www.bing.com/th?id=ONUT.iJiicfNMHpCyMdB7p7lz1w&pid=News"
+  },
   {
    "titulo": "Tlacotalpan, la ciudad que aprendió a vivir con el agua",
    "resumen": "Tlacotalpan, Ver.- Con sus coloridas fachadas, amplios portales y calles llenas de historia, Tlacotalpan es una de las ciudades más emblemáticas de Veracruz, reconocida desde 1998 como Patrimonio Mund ...",
@@ -45,6 +72,15 @@
    "categoria": "Región",
    "url": "https://xeu.mx/boca-del-rio/1442778/frente-frio-11-llega-a-veracruz-habra-dos-eventos-de-norte-y-descenso-de-temperatura",
    "imagen": "http://www.bing.com/th?id=ONUT.IILqji_AZDLO5DS-_oSqPA&pid=News"
+  },
+  {
+   "titulo": "INAH realiza coloquio sobre la historia y el patrimonio arquitectónico de Veracruz",
+   "resumen": "Investigadores independientes compartieron la historia de la antigua estación del Ferrocarril Mexicano, el Torreón de Molino de Veracruz y el Teatro Nezahualcóyotl de Tlacotalpan. E ...",
+   "fuente": "Imagen de Veracruz",
+   "fecha": "2026-12-05T13:15:00+00:00",
+   "categoria": "Región",
+   "url": "https://imagendeveracruz.mx/espectaculos/inah-realiza-coloquio-sobre-la-historia-y-el-patrimonio-arquitectonico-de-veracruz-20261205-0042.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.w3nFzObObCUYPrKZMHAwFQ&pid=News"
   },
   {
    "titulo": "Frente frío 11 modifica condiciones meteorológicas en Oaxaca y Veracruz; Papaloapan tendrá amaneceres frescos y lluvias aisladas",
@@ -324,42 +360,6 @@
    "categoria": "Región",
    "url": "https://imagendeveracruz.mx/estado/zafra-en-veracruz-captan-a-decenas-de-conejos-y-ratones-salir-de-los-campos-tras-la-quema-de-canales-20261126-0107.html",
    "imagen": "http://www.bing.com/th?id=ONUT.e6R5IehZ3f7m-bMBqok9LQ&pid=News"
-  },
-  {
-   "titulo": "Tlacotalpan rendirá homenaje a Gonzalo Aguirre Beltrán y Humberto Aguirre Tinoco con actividades culturales",
-   "resumen": "El programa incluye conferencias, exposiciones, un documental, una mesa de diálogo y presentaciones artísticas para reconocer las aportaciones de ambos tlacotalpeños ...",
-   "fuente": "Imagen de Veracruz",
-   "fecha": "2026-11-26T13:02:00+00:00",
-   "categoria": "Cultura",
-   "url": "https://imagendeveracruz.mx/veracruz/tlacotalpan-rendira-homenaje-a-gonzalo-aguirre-beltran-y-humberto-aguirre-tinoco-con-actividades-culturales-20261126-0066.html",
-   "imagen": "http://www.bing.com/th?id=ONUT.VzzP-arudkD9pTd-i-CSDw&pid=News"
-  },
-  {
-   "titulo": "Detienen con armas y drogas a excandidato de Movimiento Ciudadano a alcalde de Cosamaloapan",
-   "resumen": "José Antonio Chiunti Salto, quien contendió por la alcaldía en 2021, fue detenido en Boca del Río en posesión de un arma, presunta droga y una camioneta ...",
-   "fuente": "e-veracruz",
-   "fecha": "2026-11-26T12:25:00+00:00",
-   "categoria": "Seguridad",
-   "url": "https://e-veracruz.mx/seguridad/detienen-con-armas-y-drogas-a-excandidato-de-movimiento-ciudadano-a-alcalde-de-cosamaloapan",
-   "imagen": "http://www.bing.com/th?id=ONUT.dZVHUFsmPScAWxdSxuLxOA&pid=News"
-  },
-  {
-   "titulo": "¡SERGIO GOYRI EN TLACOTALPAN!",
-   "resumen": "El reconocido actor, director y productor mexicano Sergio Goyri realizó una visita oficial al municipio de Tlacotalpan, despertó expectativa entre los habitantes y autoridades locales ante la posibili ...",
-   "fuente": "Notiver",
-   "fecha": "2026-11-26T10:00:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.notiver.com/primera/sergio-goyri-en-tlacotalpan/",
-   "imagen": "http://www.bing.com/th?id=ONUT.Nxf63OCFIhCBiJ9H5Z-PUg&pid=News"
-  },
-  {
-   "titulo": "Aire ártico prolonga el frío en Oaxaca y Veracruz; persistirán efectos en la Cuenca del Papaloapan",
-   "resumen": "➡️ El frente frío número 8 dejará de afectar territorio mexicano, pero la masa de aire ártico asociada mantendrá el descenso de temperaturas en regiones del oriente y sureste del país. ➡️ Se prevén ra ...",
-   "fuente": "El Piñero",
-   "fecha": "2026-11-26T09:26:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.elpinero.mx/aire-artico-prolonga-el-frio-en-oaxaca-y-veracruz-persistiran-efectos-en-la-cuenca-del-papaloapan/",
-   "imagen": "http://www.bing.com/th?id=ONUT.W7322tWqevZGQ5CscSldww&pid=News"
   }
  ]
 }
