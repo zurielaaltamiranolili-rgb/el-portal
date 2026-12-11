@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-11T05:00:39.717244+00:00",
+ "actualizado": "2026-12-11T22:41:59.752641+00:00",
  "noticias": [
+  {
+   "titulo": "Sismo de magnitud 3.6 sacude al suroeste de Isla, Veracruz",
+   "resumen": "El Servicio Sismológico Nacional registró un movimiento telúrico en el estado de Veracruz durante la madrugada.",
+   "fuente": "El Heraldo de México",
+   "fecha": "2026-12-11T06:03:00+00:00",
+   "categoria": "Región",
+   "url": "https://heraldodemexico.com.mx/nacional/2026/12/11/sismo-de-magnitud-36-en-isla-veracruz-hoy-11-de-diciembre-de-2026-2931155.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.xrShKBBeQ9WX2Ub8AodNbw&pid=News"
+  },
   {
    "titulo": "BITÁCORA POLÍTICA | El apellido Herrera busca espacio en la sucesión",
    "resumen": "Este jueves 10 de diciembre, a las 13:00 horas, en el auditorio del SUTERM de Cosamaloapan, Javier Herrera Borunda rendirá su segundo informe de labores como diputado federal. Un acto que, más allá de ...",
@@ -351,15 +360,6 @@
    "categoria": "Seguridad",
    "url": "https://imagendeveracruz.mx/policiaca/motociclista-muere-y-mujer-queda-gravemente-herida-tras-accidente-en-cosamaloapan-20261129-0027.html",
    "imagen": "http://www.bing.com/th?id=ONUT.UOBqfXBe0OUNsa7vy7lcOw&pid=News"
-  },
-  {
-   "titulo": "“En movilidad hemos avanzado lo que no se hizo en décadas”, afirma Rocío Nahle al mencionar transporte en la Cuenca del Papaloapan",
-   "resumen": "➡️ La gobernadora incluyó a Cosamaloapan y Carlos A. Carrillo entre los municipios donde opera el nuevo sistema de transporte público. ➡️ En dos años, el Gobierno de Veracruz reportó una inversión est ...",
-   "fuente": "El Piñero",
-   "fecha": "2026-11-28T15:07:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.elpinero.mx/en-movilidad-hemos-avanzado-lo-que-no-se-hizo-en-decadas-afirma-rocio-nahle-al-mencionar-transporte-en-la-cuenca-del-papaloapan/",
-   "imagen": ""
   }
  ]
 }
