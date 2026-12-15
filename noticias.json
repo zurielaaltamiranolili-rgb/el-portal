@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-14T09:17:02.328679+00:00",
+ "actualizado": "2026-12-15T09:12:05.248805+00:00",
  "noticias": [
+  {
+   "titulo": "Sheinbaum alerta por Norte y lluvias intensas en Veracruz y otros 6 estados por frente frío 12",
+   "resumen": "La presidenta advirtió que el sistema frontal provocará precipitaciones fuertes en Veracruz y otros seis estados este lunes y martes ...",
+   "fuente": "Imagen de Veracruz",
+   "fecha": "2026-12-14T16:59:00+00:00",
+   "categoria": "Región",
+   "url": "https://imagendeveracruz.mx/estado/sheinbaum-alerta-por-norte-y-lluvias-intensas-en-veracruz-y-otros-6-estados-por-frente-frio-12-20261214-0102.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.GultGf6tUShvnpM8fhNbyg&pid=News"
+  },
+  {
+   "titulo": "Oaxaca y Veracruz, en alerta por temporal de lluvias y evento de Norte; Cuenca del Papaloapan resentirá efectos del frente 12",
+   "resumen": "➡️ La interacción del sistema frontal con las corrientes en chorro polar y subtropical provocará precipitaciones intensas en territorio veracruzano y muy fuertes en regiones oaxaqueñas. ➡️ La masa de ...",
+   "fuente": "El Piñero",
+   "fecha": "2026-12-14T03:32:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.elpinero.mx/oaxaca-y-veracruz-en-alerta-por-temporal-de-lluvias-y-evento-de-norte-cuenca-del-papaloapan-resentira-efectos-del-frente-12/",
+   "imagen": "http://www.bing.com/th?id=ONUT.M_UPKo_S9RdX2rDEUZHbJg&pid=News"
+  },
   {
    "titulo": "Dos jóvenes resultan lesionados tras derrapar en motocicleta en calles de Cosamaloapan",
    "resumen": "Los tripulantes perdieron el control al encontrarse con un montículo de tierra en la colonia Hidalgo. Ambos fueron trasladados a la Clínica 35 del IMSS para recibir atención médica ...",
@@ -342,24 +360,6 @@
    "categoria": "Seguridad",
    "url": "https://www.notiver.com/sucesos/tragico-motocicletazo/",
    "imagen": "http://www.bing.com/th?id=ONUT.SwcB_2bYm0MgS0sGtYPOTg&pid=News"
-  },
-  {
-   "titulo": "¡Cosamaloapan está de fiesta! Inauguran sucursal de Farmacias del Centro",
-   "resumen": "Sociedad | - Con la apertura en Cosamaloapan, la empresa suma 16 sucursales tras 18 años en el mercado. - Por inauguración ofrec ...",
-   "fuente": "xeu noticias",
-   "fecha": "2026-11-30T05:57:00+00:00",
-   "categoria": "Cultura",
-   "url": "https://xeu.mx/sociedad/1442125/cosamaloapan-esta-de-fiesta-inauguran-sucursal-de-farmacias-del-centro",
-   "imagen": "http://www.bing.com/th?id=ONUT.QcbzOeOTlMgAp2pgM4x0dg&pid=News"
-  },
-  {
-   "titulo": "Buscan a Armando Fernández, desaparecido en Cosamaloapan; piden ayuda para localizarlo",
-   "resumen": "Comisión Estatal de Búsqueda emitió una ficha para localizarlo; fue visto por última vez el 26 de noviembre en Cosamaloapan, Veracruz.",
-   "fuente": "Imagen de Veracruz",
-   "fecha": "2026-11-29T18:59:00+00:00",
-   "categoria": "Región",
-   "url": "https://imagendeveracruz.mx/estado/buscan-a-armando-fernandez-desaparecido-en-cosamaloapan-piden-ayuda-para-localizarlo-20261129-0065.html",
-   "imagen": "http://www.bing.com/th?id=ONUT.qmzWSHm62oVlndz8KMlGeg&pid=News"
   }
  ]
 }
