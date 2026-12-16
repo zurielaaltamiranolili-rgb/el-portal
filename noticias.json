@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-15T09:12:05.248805+00:00",
+ "actualizado": "2026-12-16T05:25:27.523740+00:00",
  "noticias": [
+  {
+   "titulo": "Atropellan a motociclista en Cosamaloapan y conductor escapa; joven resulta con posibles fracturas",
+   "resumen": "Mario Talarico Duke, de 29 años, fue impactado por una camioneta en el bulevar San Cristóbal. Paramédicos lo trasladaron al Hospital Regional; el responsable huyó sin auxiliarlo ...",
+   "fuente": "Imagen de Veracruz",
+   "fecha": "2026-12-15T15:58:00+00:00",
+   "categoria": "Región",
+   "url": "https://imagendeveracruz.mx/policiaca/atropellan-a-motociclista-en-cosamaloapan-y-conductor-escapa-joven-resulta-con-posibles-fracturas-20261215-0086.html",
+   "imagen": ""
+  },
+  {
+   "titulo": "Buscan a Armando, desaparecido desde hace 19 días en Cosamaloapan",
+   "resumen": "La CEBV emitió la ficha de búsqueda de Armando Fernández, quien desapareció el pasado 26 de noviembre al sur de Veracruz, en el municipio de Cosamaloapan.",
+   "fuente": "La Silla Rota",
+   "fecha": "2026-12-15T06:15:00+00:00",
+   "categoria": "Región",
+   "url": "https://lasillarota.com/veracruz/estado/2026/12/15/buscan-a-armando-desaparecido-desde-hace-19-dias-en-cosamaloapan-541882.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.E5tgyZ7tLgdO8sBFuwGmvw&pid=News"
+  },
   {
    "titulo": "Sheinbaum alerta por Norte y lluvias intensas en Veracruz y otros 6 estados por frente frío 12",
    "resumen": "La presidenta advirtió que el sistema frontal provocará precipitaciones fuertes en Veracruz y otros seis estados este lunes y martes ...",
@@ -342,24 +360,6 @@
    "categoria": "Región",
    "url": "https://cambiodigitalnoticias.com/bloquean-carretera-por-falta-de-electricidad-en-tlacotalpan/",
    "imagen": "http://www.bing.com/th?id=ONUT.orDVNdvMjMv81rXJFfACqA&pid=News"
-  },
-  {
-   "titulo": "Cosamaloapan se pintará de Verde",
-   "resumen": "En política, las fechas, los escenarios, las convocatorias y hasta la distribución de los invitados suelen tener una lectura que va más allá del protocolo.El jueves 10 de diciembre, a las dos de la ta ...",
-   "fuente": "cambiodigitalnoticias",
-   "fecha": "2026-11-30T12:47:00+00:00",
-   "categoria": "Región",
-   "url": "https://cambiodigitalnoticias.com/cosamaloapan-se-pintara-de-verde/",
-   "imagen": "http://www.bing.com/th?id=ONUT.Aa1PonjOZR_8qfsPfVKrPg&pid=News"
-  },
-  {
-   "titulo": "¡MOTOCICLETAZO! - UN MUERTO Y UNA MUJER HERIDA EN UN ACCIDENTE EN COSAMALOAPAN",
-   "resumen": "Un motociclista identificado como Nazario Galán Aguilar murió a causa de un accidente de motocicleta ocurrido sobre carretera federal 175, en el tramo Cosamaloapan-Tuxtepec, en el municipio de Cosamal ...",
-   "fuente": "Notiver",
-   "fecha": "2026-11-30T10:00:00+00:00",
-   "categoria": "Seguridad",
-   "url": "https://www.notiver.com/sucesos/tragico-motocicletazo/",
-   "imagen": "http://www.bing.com/th?id=ONUT.SwcB_2bYm0MgS0sGtYPOTg&pid=News"
   }
  ]
 }
