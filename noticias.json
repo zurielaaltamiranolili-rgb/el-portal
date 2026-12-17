@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-17T12:07:54.946964+00:00",
+ "actualizado": "2026-12-17T19:28:50.539834+00:00",
  "noticias": [
+  {
+   "titulo": "Oaxaca y Veracruz, en alerta por temporal de lluvias muy fuertes y evento de Norte; Cuenca del Papaloapan resentirá sus efectos",
+   "resumen": "➡️ El frente frío número 13 interactuará con un canal de baja presión, favoreciendo precipitaciones que podrían incrementar los niveles de ríos y arroyos. ➡️ La masa de aire polar asociada al sistema ...",
+   "fuente": "El Piñero",
+   "fecha": "2026-12-17T03:39:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.elpinero.mx/oaxaca-y-veracruz-en-alerta-por-temporal-de-lluvias-muy-fuertes-y-evento-de-norte-cuenca-del-papaloapan-resentira-sus-efectos/",
+   "imagen": "http://www.bing.com/th?id=ONUT.RDh-aqE8HpB5b0lQuAb7Tg&pid=News"
+  },
+  {
+   "titulo": "Christian Romero Pérez rinde su Primer Informe de Gobierno ante un Teatro Nezahualcóyotl abarrotado",
+   "resumen": "Más de 13 alcaldes, diputados y senadores respaldan su gestión. En un acto que reunió a representantes de distintos sectores de la sociedad y autoridades de diversos municipios, el presidente municipa ...",
+   "fuente": "El Dictamen",
+   "fecha": "2026-12-16T21:08:00+00:00",
+   "categoria": "Comunidad",
+   "url": "https://www.eldictamen.mx/christian-romero-perez-rinde-su-primer-informe-de-gobierno/",
+   "imagen": "https://www.eldictamen.mx/wp-content/uploads/2026/12/Christian-Romero-Perez-1200x675.webp"
+  },
   {
    "titulo": "Se dispara el precio del jitomate; alcanza los 120 pesos en la Cuenca",
    "resumen": "Cosamaloapan, Ver.- En municipios de la Cuenca del Papaloapan, el precio del jitomate rojo ya superó los 100 pesos por kilogramo y en algunas localidades y rancherías alcanza hasta los 120; situación ...",
@@ -342,24 +360,6 @@
    "categoria": "Región",
    "url": "https://www.elpinero.mx/persistiran-lluvias-en-oaxaca-y-veracruz-por-frente-frio-9-nuevo-sistema-frontal-ingresa-a-mexico/",
    "imagen": "http://www.bing.com/th?id=ONUT.jWqhMRGCETa5pnYOFfh9AA&pid=News"
-  },
-  {
-   "titulo": "Camioneta intenta ganarle el paso al tren y termina impactada en Cosamaloapan, Veracruz",
-   "resumen": "El conductor intentó ganarle el paso a la locomotora 9171 cuando se dirigía hacia Cosamaloapan; el tren se retiró antes de los peritajes ...",
-   "fuente": "Imagen de Veracruz",
-   "fecha": "2026-12-01T18:07:00+00:00",
-   "categoria": "Región",
-   "url": "https://imagendeveracruz.mx/policiaca/camioneta-intenta-ganarle-el-paso-al-tren-y-termina-impactada-en-cosamaloapan-veracruz-20261201-0108.html",
-   "imagen": "http://www.bing.com/th?id=ONUT.GROjOMjak5houltF7pH_3A&pid=News"
-  },
-  {
-   "titulo": "Sefiplan evita dar precios de cada unidad Atenas, Totonaco, Quetzali, Ulúa y Papaloapan que circulan",
-   "resumen": "Aunque Sefiplan reportó una inversión de mil 466.8 millones de pesos para modernizar el transporte público en Veracruz, no detalló el precio individual de los 316 autobuses incorporados ...",
-   "fuente": "OEM",
-   "fecha": "2026-12-01T10:59:00+00:00",
-   "categoria": "Región",
-   "url": "https://oem.com.mx/diariodexalapa/local/sefiplan-evita-dar-precios-de-cada-unidad-atenas-totonaco-quetzali-ulua-y-papaloapan-que-circulan-33398464",
-   "imagen": ""
   }
  ]
 }
