@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-18T15:40:28.512239+00:00",
+ "actualizado": "2026-12-18T21:27:14.033300+00:00",
  "noticias": [
+  {
+   "titulo": "Este viernes y mañana sábado habrá norte con rachas de 60 km/h en Veracruz",
+   "resumen": "De acuerdo al Centro Hidrometeorológico Regional de la CONAGUA, con sede en Boca del Río, para este viernes 18 de diciembre, se esperan vientos ...",
+   "fuente": "El Dictamen",
+   "fecha": "2026-12-18T10:38:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.eldictamen.mx/habra-norte-con-rachas-de-60-km-h-en-veracruz/",
+   "imagen": "https://www.eldictamen.mx/wp-content/uploads/2024/10/Clima-en-Veracruz_-Se-espera-norte-fuerte-el-miercoles.jpg"
+  },
+  {
+   "titulo": "Temporal golpeará a Oaxaca y Veracruz; Cuenca del Papaloapan en alerta por efectos del frente frío 13",
+   "resumen": "➡️ El Servicio Meteorológico Nacional pronostica precipitaciones muy fuertes en el sur de Veracruz y fuertes en territorio oaxaqueño, con riesgo de encharcamientos y crecida de afluentes. ➡️ La intera ...",
+   "fuente": "El Piñero",
+   "fecha": "2026-12-18T03:37:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.elpinero.mx/temporal-golpeara-a-oaxaca-y-veracruz-cuenca-del-papaloapan-en-alerta-por-efectos-del-frente-frio-13/",
+   "imagen": "http://www.bing.com/th?id=ONUT.oJ4TbZijjliJVD_f4g44bQ&pid=News"
+  },
   {
    "titulo": "Anomalías en el Ayuntamiento de Cosamaloapan: Contralor sin Cédula Profesional mueve los hilos del municipio/ Claudia Guerrero/ Opinión",
    "resumen": "Columna Entre lo Utópico y Verdadero Antes de iniciar esta entrega, una profunda tristeza me embarga por la muerte de la artista, escultora y amiga Edith Berlín, como era conocida por su grande obra y ...",
@@ -342,24 +360,6 @@
    "categoria": "Región",
    "url": "https://www.elpinero.mx/vaguada-y-entrada-de-humedad-provocaran-lluvias-en-oaxaca-y-veracruz-cuenca-del-papaloapan-con-posibilidad-de-precipitaciones/",
    "imagen": "http://www.bing.com/th?id=ONUT.-arcm9FGbpQhWudKUXS8pA&pid=News"
-  },
-  {
-   "titulo": "Prevén lluvias en Oaxaca, Veracruz y la Cuenca del Papaloapan mientras avanzan nuevos frentes fríos en México",
-   "resumen": "➡️ El ingreso de humedad del océano Pacífico, golfo de México y mar Caribe favorecerá la formación de nubosidad y precipitaciones en el sur y sureste del país. ➡️ El sistema frontal número 10 afecta a ...",
-   "fuente": "El Piñero",
-   "fecha": "2026-12-03T10:03:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.elpinero.mx/preven-lluvias-en-oaxaca-veracruz-y-la-cuenca-del-papaloapan-mientras-avanzan-nuevos-frentes-frios-en-mexico/",
-   "imagen": "http://www.bing.com/th?id=ONUT.jNHtDiZsiVw9_ZZvtWoHlA&pid=News"
-  },
-  {
-   "titulo": "Anuncia el SAT últimas jornadas móviles de 2026 en la Cuenca del Papaloapan",
-   "resumen": "Veracruz, Ver.- A fin de facilitar el cumplimiento de las obligaciones fiscales, el Servicio de Administración Tributaria (SAT), instalará módulos en los municipios de Carlos A. Carrillo y Tres Valles ...",
-   "fuente": "cambiodigitalnoticias",
-   "fecha": "2026-12-03T09:10:00+00:00",
-   "categoria": "Seguridad",
-   "url": "https://cambiodigitalnoticias.com/anuncia-el-sat-ultimas-jornadas-moviles-de-2026-en-la-cuenca-del-papaloapan-%f0%9f%93%b9/",
-   "imagen": "http://www.bing.com/th?id=ONUT.dl0X8IFSG9audiRK3JbVWQ&pid=News"
   }
  ]
 }
