@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-19T11:15:46.899124+00:00",
+ "actualizado": "2026-12-19T16:17:41.358712+00:00",
  "noticias": [
+  {
+   "titulo": "Temporal de fin de semana dejará lluvias muy fuertes en Oaxaca y Veracruz; alertan por crecida de ríos en la Cuenca",
+   "resumen": "➡️ Los efectos del frente frío número 13 y su masa de aire polar favorecerán precipitaciones de hasta 75 milímetros en el noreste oaxaqueño y sur veracruzano. ➡️ Se prevén rachas de viento de hasta 80 ...",
+   "fuente": "El Piñero",
+   "fecha": "2026-12-19T08:06:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.elpinero.mx/temporal-de-fin-de-semana-dejara-lluvias-muy-fuertes-en-oaxaca-y-veracruz-alertan-por-crecida-de-rios-en-la-cuenca/",
+   "imagen": "http://www.bing.com/th?id=ONUT.GyhvJatLmaGhFhZhE63l9Q&pid=News"
+  },
+  {
+   "titulo": "Masa polar reforzará el frío en Veracruz; prevén lluvias y heladas",
+   "resumen": "El frente frío 13 mantendrá condiciones de lluvia de hasta 70 milímetros en el sur del estado y rachas de norte de hasta 50 km/h en las costas.",
+   "fuente": "AVC Noticias",
+   "fecha": "2026-12-19T07:50:00+00:00",
+   "categoria": "Región",
+   "url": "https://avcnoticias.com.mx/masa-polar-reforzara-el-frio-en-veracruz-preven-lluvias-y-heladas/",
+   "imagen": "http://www.bing.com/th?id=ONUT.jeCKU30B3nJvEJoPRkVw-w&pid=News"
+  },
+  {
+   "titulo": "Ambiente templado a fresco con probabilidad de lluvias en regiones montañosas y sur de Veracruz",
+   "resumen": "Xalapa, Ver.- Se prevé que durante este día dominen condiciones de cielo nublado, con las lluvias más importantes en la parte alta del Papaloapan, la región de Los Tuxtlas, sectores montañosos y las c ...",
+   "fuente": "MÁSNOTICIAS",
+   "fecha": "2026-12-19T07:08:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.masnoticias.mx/ambiente-templado-a-fresco-con-probabilidad-de-lluvias-en-regiones-montanosas-y-sur-de-veracruz/",
+   "imagen": "http://www.bing.com/th?id=ONUT.8QoHctY-LOtm2tS24uPo2Q&pid=News"
+  },
   {
    "titulo": "Este viernes y mañana sábado habrá norte con rachas de 60 km/h en Veracruz",
    "resumen": "De acuerdo al Centro Hidrometeorológico Regional de la CONAGUA, con sede en Boca del Río, para este viernes 18 de diciembre, se esperan vientos ...",
@@ -333,33 +360,6 @@
    "categoria": "Región",
    "url": "https://xeu.mx/boca-del-rio/1442974/se-reforzara-el-frente-frio-11-preven-norte-con-rachas-de-80-kmh-en-veracruz",
    "imagen": "http://www.bing.com/th?id=ONUT.c-fYBnMrCRti_tc7XVOfgQ&pid=News"
-  },
-  {
-   "titulo": "Frente frío 11 llega a Veracruz",
-   "resumen": "El Diario de Tuxpan – noticias del Estado, nacionales, policíacas y opinión desde Tuxpan, Veracruz. Un periódico del Grupo Editorial Sánchez. Sección Estado.",
-   "fuente": "El Heraldo de Tuxpan",
-   "fecha": "2026-12-07T09:55:00+00:00",
-   "categoria": "Seguridad",
-   "url": "https://elheraldodetuxpan.com.mx/estado/168483-frente-frio-11-llega-a-veracruz.html",
-   "imagen": "http://www.bing.com/th?id=ONUT.pmLjhhl_MIhrO0GOXqsWYA&pid=News"
-  },
-  {
-   "titulo": "Doble evento de Norte en Veracruz: pronostican rachas de hasta 90 km/h esta semana",
-   "resumen": "Boca del Río | Este lunes se registra el paso del Frente Frío número 11 y de un canal de baja presión sobre aguas del Golfo de México. ...",
-   "fuente": "xeu noticias",
-   "fecha": "2026-12-06T23:27:00+00:00",
-   "categoria": "Región",
-   "url": "https://xeu.mx/boca-del-rio/1442856/doble-evento-de-norte-en-veracruz-pronostican-rachas-de-hasta-90-kmh-esta-semana",
-   "imagen": "http://www.bing.com/th?id=ONUT.1fXHEX0P81R87f8qAZXWaQ&pid=News"
-  },
-  {
-   "titulo": "Frente frío 11 llega a Veracruz: habrá dos eventos de Norte y descenso de temperatura",
-   "resumen": "Boca del Río | Este domingo 6 de diciembre se espera ambiente cálido en la zona conurbada Veracruz-Boca del Río; sin embargo, en las pr ...",
-   "fuente": "xeu noticias",
-   "fecha": "2026-12-06T00:34:00+00:00",
-   "categoria": "Región",
-   "url": "https://xeu.mx/boca-del-rio/1442778/frente-frio-11-llega-a-veracruz-habra-dos-eventos-de-norte-y-descenso-de-temperatura",
-   "imagen": "http://www.bing.com/th?id=ONUT.IILqji_AZDLO5DS-_oSqPA&pid=News"
   }
  ]
 }
