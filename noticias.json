@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T16:17:41.358712+00:00",
+ "actualizado": "2026-12-19T20:44:20.635651+00:00",
  "noticias": [
   {
    "titulo": "Temporal de fin de semana dejará lluvias muy fuertes en Oaxaca y Veracruz; alertan por crecida de ríos en la Cuenca",
@@ -20,6 +20,15 @@
    "imagen": "http://www.bing.com/th?id=ONUT.jeCKU30B3nJvEJoPRkVw-w&pid=News"
   },
   {
+   "titulo": "Frente frío 13 mantiene lluvias y descenso de temperatura en Veracruz",
+   "resumen": "El norte de Veracruz tendrá cielo nublado, lluvias dispersas y rachas de viento de hasta 50 kilómetros por hora.El frente frío número 13 y el ...",
+   "fuente": "MEGANOTICIAS",
+   "fecha": "2026-12-19T07:46:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.meganoticias.mx/tuxpan/noticia/frente-fr%C3%ADo-13-mantiene-lluvias-y-descenso-de-temperatura-en-veracruz/799695",
+   "imagen": "http://www.bing.com/th?id=ONUT.CEGWNEWlMRnGgDEX9Y7ahA&pid=News"
+  },
+  {
    "titulo": "Ambiente templado a fresco con probabilidad de lluvias en regiones montañosas y sur de Veracruz",
    "resumen": "Xalapa, Ver.- Se prevé que durante este día dominen condiciones de cielo nublado, con las lluvias más importantes en la parte alta del Papaloapan, la región de Los Tuxtlas, sectores montañosos y las c ...",
    "fuente": "MÁSNOTICIAS",
@@ -27,6 +36,15 @@
    "categoria": "Región",
    "url": "https://www.masnoticias.mx/ambiente-templado-a-fresco-con-probabilidad-de-lluvias-en-regiones-montanosas-y-sur-de-veracruz/",
    "imagen": "http://www.bing.com/th?id=ONUT.8QoHctY-LOtm2tS24uPo2Q&pid=News"
+  },
+  {
+   "titulo": "Persistirán lluvias y nieblas este sábado en Veracruz por reforzamiento del frente frío 13",
+   "resumen": "Resumen Hoy sábado persistirá tiempo nublado con lluvias, nieblas y lloviznas en el estado de Veracruz. El viento del norte con rachas frescas en costas y el ambiente diurno de fresco a templado. Sino ...",
+   "fuente": "Al Calor Político",
+   "fecha": "2026-12-18T16:00:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.alcalorpolitico.com/informacion/persistiran-lluvias-y-nieblas-este-sabado-en-veracruz-por-reforzamiento-del-frente-frio-13-455197.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.tzl_TOF6VCem7BcDytQtZQ&pid=News"
   },
   {
    "titulo": "Este viernes y mañana sábado habrá norte con rachas de 60 km/h en Veracruz",
@@ -117,6 +135,15 @@
    "categoria": "Cultura",
    "url": "https://imagendelgolfo.mx/estado/naranjas-y-limas-hoy-inicia-la-rama-tradicion-que-surgio-en-veracruz-20261216-0059.html",
    "imagen": ""
+  },
+  {
+   "titulo": "FUERTE ACCIDENTE EN LA AUTOPISTA TINAJA-COSAMALOAPAN; REPORTAN POLICÍAS, MARINOS Y CIVILES LESIONADOS",
+   "resumen": "Redacción / El Buen Tono La Tinaja, Ver.- Un aparatoso accidente automovilístico en el que estuvo involucrada una patrulla de la Secretaría de Seguridad Pública Estatal dejó varias personas ...",
+   "fuente": "El Buen Tono",
+   "fecha": "2026-12-16T11:07:00+00:00",
+   "categoria": "Seguridad",
+   "url": "https://www.elbuentono.com.mx/fuerte-accidente-en-la-autopista-tinaja-cosamaloapan-reportan-policias-marinos-y-civiles-lesionados/",
+   "imagen": "http://www.bing.com/th?id=ONUT.qvjg0ar4WHv7zquOAnMrzQ&pid=News"
   },
   {
    "titulo": "Persisten el ambiente invernal y las precipitaciones en Oaxaca y Veracruz; Cuenca del Papaloapan seguirá con tiempo inestable",
@@ -333,33 +360,6 @@
    "categoria": "Región",
    "url": "https://www.elpinero.mx/frente-frio-11-golpeara-a-oaxaca-y-veracruz-con-lluvias-intensas-en-alerta-la-cuenca-del-papaloapan/",
    "imagen": "http://www.bing.com/th?id=ONUT.yvww3OPkUMjER9MCYE5DrQ&pid=News"
-  },
-  {
-   "titulo": "¿Qué hacer antes de Navidad? Desde Veracruz saldrá un tour para vivir estas tradiciones",
-   "resumen": "Veracruz Puerto | Para conocer las tradiciones decembrinas, la riqueza histórica y religiosa de los pueblos veracruzanos, la Pastoral de T ...",
-   "fuente": "xeu noticias",
-   "fecha": "2026-12-08T08:16:00+00:00",
-   "categoria": "Cultura",
-   "url": "https://xeu.mx/veracruz/1443052/que-hacer-antes-de-navidad-desde-veracruz-saldra-un-tour-para-vivir-estas-tradiciones",
-   "imagen": "http://www.bing.com/th?id=ONUT.iJiicfNMHpCyMdB7p7lz1w&pid=News"
-  },
-  {
-   "titulo": "Tlacotalpan, la ciudad que aprendió a vivir con el agua",
-   "resumen": "Tlacotalpan, Ver.- Con sus coloridas fachadas, amplios portales y calles llenas de historia, Tlacotalpan es una de las ciudades más emblemáticas de Veracruz, reconocida desde 1998 como Patrimonio Mund ...",
-   "fuente": "cambiodigitalnoticias",
-   "fecha": "2026-12-08T02:03:00+00:00",
-   "categoria": "Región",
-   "url": "https://cambiodigitalnoticias.com/tlacotalpan-la-ciudad-que-aprendio-a-vivir-con-el-agua/",
-   "imagen": "http://www.bing.com/th?id=ONUT.MR1nDyj5fD1cuWqi-K5MnA&pid=News"
-  },
-  {
-   "titulo": "Se reforzará el Frente Frío 11; prevén norte con rachas de 80 km/h en Veracruz",
-   "resumen": "Boca del Río | Durante las próximas 24 horas se mantendrán los efectos del Frente Frío número 11, el cual interactúa con un canal de ba ...",
-   "fuente": "xeu noticias",
-   "fecha": "2026-12-07T23:39:00+00:00",
-   "categoria": "Región",
-   "url": "https://xeu.mx/boca-del-rio/1442974/se-reforzara-el-frente-frio-11-preven-norte-con-rachas-de-80-kmh-en-veracruz",
-   "imagen": "http://www.bing.com/th?id=ONUT.c-fYBnMrCRti_tc7XVOfgQ&pid=News"
   }
  ]
 }
