@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-19T20:44:20.635651+00:00",
+ "actualizado": "2026-12-19T23:39:52.000443+00:00",
  "noticias": [
+  {
+   "titulo": "Frente frío 13 golpea a Veracruz: lluvias de hasta 70 mm y frío de 3 °C",
+   "resumen": "El refuerzo de una masa de aire polar vinculada al frente frío número 13 mantiene este sábado 19 de diciembre un escenario de frío, nieblas, lloviznas y lluvias en gran parte de Veracruz, con riesgo d ...",
+   "fuente": "PalabrasClaras.mx",
+   "fecha": "2026-12-19T10:00:00+00:00",
+   "categoria": "Región",
+   "url": "https://palabrasclaras.mx/estatal/frente-frio-13-golpea-a-veracruz-lluvias-de-hasta-70-mm-y-frio-de-3-c/",
+   "imagen": "http://www.bing.com/th?id=ONUT.BykcNPrAf0Bx26PGkf83Tw&pid=News"
+  },
   {
    "titulo": "Temporal de fin de semana dejará lluvias muy fuertes en Oaxaca y Veracruz; alertan por crecida de ríos en la Cuenca",
    "resumen": "➡️ Los efectos del frente frío número 13 y su masa de aire polar favorecerán precipitaciones de hasta 75 milímetros en el noreste oaxaqueño y sur veracruzano. ➡️ Se prevén rachas de viento de hasta 80 ...",
@@ -351,15 +360,6 @@
    "categoria": "Región",
    "url": "https://imagendeveracruz.mx/policiaca/motociclista-sufre-fuerte-golpe-en-la-cabeza-tras-chocar-contra-un-chevy-en-cosamaloapan-20261208-0058.html",
    "imagen": "http://www.bing.com/th?id=ONUT.iAzSipTTumnO9JjIVBO31Q&pid=News"
-  },
-  {
-   "titulo": "Frente frío 11 golpeará a Oaxaca y Veracruz con lluvias intensas; en alerta la Cuenca del Papaloapan",
-   "resumen": "➡️ La interacción del sistema frontal con un canal de baja presión favorecerá precipitaciones que podrían incrementar los niveles de ríos y arroyos, así como provocar inundaciones y deslaves. ➡️ La ma ...",
-   "fuente": "El Piñero",
-   "fecha": "2026-12-08T09:37:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.elpinero.mx/frente-frio-11-golpeara-a-oaxaca-y-veracruz-con-lluvias-intensas-en-alerta-la-cuenca-del-papaloapan/",
-   "imagen": "http://www.bing.com/th?id=ONUT.yvww3OPkUMjER9MCYE5DrQ&pid=News"
   }
  ]
 }
