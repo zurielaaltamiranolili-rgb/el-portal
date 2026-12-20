@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-20T08:58:31.413577+00:00",
+ "actualizado": "2026-12-20T15:04:49.980804+00:00",
  "noticias": [
+  {
+   "titulo": "Se incendia vehículo en la autopista La Tinaja-Cosamaloapan",
+   "resumen": "AGENCIA Cosamaloapan, Ver.- Un vehículo se incendió sobre la autopista La Tinaja-Cosamaloapan, a la altura del kilómetro 4+500, en dirección de norte a sur, con rumbo a Cosamaloapan. El reporte ...",
+   "fuente": "El Buen Tono",
+   "fecha": "2026-12-20T05:22:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.elbuentono.com.mx/se-incendia-vehiculo-en-la-autopista-la-tinaja-cosamaloapan/",
+   "imagen": "http://www.bing.com/th?id=ONUT.AH5tqYc8tYo69J4Dmghf1A&pid=News"
+  },
   {
    "titulo": "Frente frío 13 golpea a Veracruz: lluvias de hasta 70 mm y frío de 3 °C",
    "resumen": "El refuerzo de una masa de aire polar vinculada al frente frío número 13 mantiene este sábado 19 de diciembre un escenario de frío, nieblas, lloviznas y lluvias en gran parte de Veracruz, con riesgo d ...",
@@ -351,15 +360,6 @@
    "categoria": "Región",
    "url": "https://xeu.mx/boca-del-rio/1443212/viene-otro-golpe-de-norte-rachas-violentas-y-lluvias-intensas-amenazan-a-veracruz",
    "imagen": "http://www.bing.com/th?id=ONUT.orehFF3H7shupoLzSYUpAA&pid=News"
-  },
-  {
-   "titulo": "Lluvias muy fuertes y descenso de temperaturas marcarán la jornada en Oaxaca, Veracruz y la Cuenca del Papaloapan por refuerzo del frente frío 11",
-   "resumen": "➡️ Una nueva masa de aire frío y su interacción con un canal de baja presión favorecerán precipitaciones que podrían provocar encharcamientos, inundaciones y crecidas de ríos y arroyos. ➡️ Durante la ...",
-   "fuente": "El Piñero",
-   "fecha": "2026-12-09T09:38:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.elpinero.mx/lluvias-muy-fuertes-y-descenso-de-temperaturas-marcaran-la-jornada-en-oaxaca-veracruz-y-la-cuenca-del-papaloapan-por-refuerzo-del-frente-frio-11/",
-   "imagen": "http://www.bing.com/th?id=ONUT.EzXvHd1GSFgyHITtbrSkYA&pid=News"
   }
  ]
 }
