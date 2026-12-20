@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T23:39:52.000443+00:00",
+ "actualizado": "2026-12-20T02:57:06.935681+00:00",
  "noticias": [
   {
    "titulo": "Frente frío 13 golpea a Veracruz: lluvias de hasta 70 mm y frío de 3 °C",
@@ -54,6 +54,15 @@
    "categoria": "Región",
    "url": "https://www.alcalorpolitico.com/informacion/persistiran-lluvias-y-nieblas-este-sabado-en-veracruz-por-reforzamiento-del-frente-frio-13-455197.html",
    "imagen": "http://www.bing.com/th?id=ONUT.tzl_TOF6VCem7BcDytQtZQ&pid=News"
+  },
+  {
+   "titulo": "Gobernamos sin colores, con unidad y con el corazón, afirma Beto Cobos en Primer Informe",
+   "resumen": "Al rendir su Primer Informe de Gobierno, el alcalde de Alvarado, Beto Cobos Márquez, dio a conocer que en el presente ejercicio fiscal el Gobierno municipal integró una cartera de 37 obras y proyectos ...",
+   "fuente": "Al Calor Político",
+   "fecha": "2026-12-18T16:00:00+00:00",
+   "categoria": "Seguridad",
+   "url": "https://www.alcalorpolitico.com/informacion/gobernamos-sin-colores-con-unidad-y-con-el-corazon-afirma-beto-cobos-en-primer-informe-455206.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.pieUL0XGdhWOm2OEnEzDpw&pid=News"
   },
   {
    "titulo": "Este viernes y mañana sábado habrá norte con rachas de 60 km/h en Veracruz",
@@ -117,6 +126,15 @@
    "categoria": "Región",
    "url": "https://weather.com/es-MX/mx/veracruz/city/cosamaloapan/monthly",
    "imagen": ""
+  },
+  {
+   "titulo": "Cinco sentencias condenatorias y 19 vinculaciones a proceso fortalecen el combate a la impunidad en Veracruz",
+   "resumen": "Como resultado de las acciones operativas y de investigación que realiza la Fiscalía General del Estado de Veracruz, en las últimas 24 horas logró 24 resoluciones judiciales, consolidando avances en e ...",
+   "fuente": "Noreste",
+   "fecha": "2026-12-17T04:54:00+00:00",
+   "categoria": "Seguridad",
+   "url": "https://noreste.net/nota.php?id=7043470",
+   "imagen": "http://www.bing.com/th?id=ONUT.2Eb-lAdYO7UgwQZOBsV3dg&pid=News"
   },
   {
    "titulo": "Christian Romero Pérez rinde su Primer Informe de Gobierno ante un Teatro Nezahualcóyotl abarrotado",
@@ -342,24 +360,6 @@
    "categoria": "Región",
    "url": "https://www.elpinero.mx/lluvias-muy-fuertes-y-descenso-de-temperaturas-marcaran-la-jornada-en-oaxaca-veracruz-y-la-cuenca-del-papaloapan-por-refuerzo-del-frente-frio-11/",
    "imagen": "http://www.bing.com/th?id=ONUT.EzXvHd1GSFgyHITtbrSkYA&pid=News"
-  },
-  {
-   "titulo": "¡Asegura techos y láminas! Norte azotará Veracruz con rachas de hasta 100 km/h",
-   "resumen": "Veracruz Puerto | Esta mañana de miércoles se registra nubosidad que cubre gran parte del norte y sur del estado de Veracruz. Hay probabil ...",
-   "fuente": "xeu noticias",
-   "fecha": "2026-12-09T00:10:00+00:00",
-   "categoria": "Región",
-   "url": "https://xeu.mx/veracruz/1443104/asegura-techos-y-laminas-norte-azotara-veracruz-con-rachas-de-hasta-100-kmh",
-   "imagen": "http://www.bing.com/th?id=ONUT.17iU6U_Nbg5bO35rhskrPA&pid=News"
-  },
-  {
-   "titulo": "Motociclista sufre fuerte golpe en la cabeza tras chocar contra un Chevy en Cosamaloapan",
-   "resumen": "Un hombre de 46 años resultó con traumatismo craneoencefálico moderado tras impactar su motocicleta por alcance contra un automóvil particular en el cruce de la avenida Independencia y la calle Ruiz ...",
-   "fuente": "Imagen de Veracruz",
-   "fecha": "2026-12-08T13:39:00+00:00",
-   "categoria": "Región",
-   "url": "https://imagendeveracruz.mx/policiaca/motociclista-sufre-fuerte-golpe-en-la-cabeza-tras-chocar-contra-un-chevy-en-cosamaloapan-20261208-0058.html",
-   "imagen": "http://www.bing.com/th?id=ONUT.iAzSipTTumnO9JjIVBO31Q&pid=News"
   }
  ]
 }
