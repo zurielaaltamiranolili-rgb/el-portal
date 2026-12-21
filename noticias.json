@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-21T09:55:53.942636+00:00",
+ "actualizado": "2026-12-21T20:37:58.757701+00:00",
  "noticias": [
+  {
+   "titulo": "Falla eléctrica en caseta de Cosamaloapan provocó filas de más de 20 kilómetros, confirma Rocío Nahle",
+   "resumen": "La gobernadora señaló que la interrupción del servicio obligó al Gobierno de Veracruz a solicitar la apertura de las casetas sin cobro para permitir el paso de tráileres, camiones y vehículos particul ...",
+   "fuente": "Imagen de Veracruz",
+   "fecha": "2026-12-21T12:02:00+00:00",
+   "categoria": "Región",
+   "url": "https://imagendeveracruz.mx/estado/falla-electrica-en-caseta-de-cosamaloapan-provoco-filas-de-mas-de-20-kilometros-confirma-rocio-nahle-20261221-0058.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.KcU9o-YgKssmMj23CKVNqQ&pid=News"
+  },
+  {
+   "titulo": "Suspenden peaje en Cosamaloapan por filas kilométricas",
+   "resumen": "Una falla eléctrica paralizó durante varias horas la caseta de Cosamaloapan, mientras que en La Antigua habilitaron carriles a contraflujo ante el aumento del tránsito previo a Navidad.",
+   "fuente": "AVC Noticias",
+   "fecha": "2026-12-21T11:14:00+00:00",
+   "categoria": "Región",
+   "url": "https://avcnoticias.com.mx/suspenden-peaje-en-cosamaloapan-por-filas-kilometricas/",
+   "imagen": "http://www.bing.com/th?id=ONUT.cJ7V7cDOimm3q_yqjU5q3w&pid=News"
+  },
+  {
+   "titulo": "Segunda tormenta invernal y frente frío 14 marcan el inicio del invierno; Oaxaca, Veracruz y la Cuenca del Papaloapan en vigilancia meteorológica",
+   "resumen": "➡️ Una vaguada atmosférica y las corrientes en chorro polar y subtropical favorecerán la formación de la segunda tormenta invernal de la temporada, con mayores efectos en el noroeste del país. ➡️ Pers ...",
+   "fuente": "El Piñero",
+   "fecha": "2026-12-21T09:49:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.elpinero.mx/segunda-tormenta-invernal-y-frente-frio-14-marcan-el-inicio-del-invierno-oaxaca-veracruz-y-la-cuenca-del-papaloapan-en-vigilancia-meteorologica/",
+   "imagen": "http://www.bing.com/th?id=ONUT.mPyFdXQY8FuaBeL2mEVLJQ&pid=News"
+  },
+  {
+   "titulo": "Nahle reporta hoteles llenos y tráfico intenso en carreteras de Veracruz",
+   "resumen": "Redacción.- En entrevista radiofónica la gobernadora Rocío Nahle García informó sobre la coordinación que hay entre la Secretaría de Seguridad Pública (SSP) y la Secretaría de Infraestructura, Comunic ...",
+   "fuente": "MÁSNOTICIAS",
+   "fecha": "2026-12-21T07:38:00+00:00",
+   "categoria": "Seguridad",
+   "url": "https://www.masnoticias.mx/nahle-reporta-hoteles-llenos-y-trafico-intenso-en-carreteras-de-veracruz/",
+   "imagen": "http://www.bing.com/th?id=ONUT.qhg8CtoAMQd0-0MDbolXMA&pid=News"
+  },
+  {
+   "titulo": "Suspenden cobro de peaje en la caseta de Cosamaloapan",
+   "resumen": "El congestionamiento vehicular registrado durante el fin de semana en carreteras de Veracruz obligó a suspender temporalmente el cobro de peaje en la caseta de Cosamaloapan y habilitar carriles a cont ...",
+   "fuente": "El Dictamen",
+   "fecha": "2026-12-21T07:01:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.eldictamen.mx/suspenden-cobro-caseta-de-cosamaloapan/",
+   "imagen": "https://www.eldictamen.mx/wp-content/uploads/2026/12/Caseta-de-Cosamaloapan-1200x675.webp"
+  },
+  {
+   "titulo": "Esto ocasionó filas kilométricas en caseta de Cosamaloapan este 20 de diciembre",
+   "resumen": "Automovilistas reportaron más de 20 kilómetros de fila desde la tarde del domingo 20 de diciembre sobre la autopista La Tinaja-Cosamaloapan a la altura de la caseta.",
+   "fuente": "La Silla Rota",
+   "fecha": "2026-12-21T02:43:00+00:00",
+   "categoria": "Región",
+   "url": "https://lasillarota.com/veracruz/estado/2026/12/21/esto-ocasiono-filas-kilometricas-en-caseta-de-cosamaloapan-este-20-de-diciembre-542595.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.TGyZGYuF1rsJYhzCBIIsFQ&pid=News"
+  },
+  {
+   "titulo": "Coordinan SSP y SICT fluidez en casetas de Veracruz",
+   "resumen": "En el marco del operativo Guadalupe-Reyes, la gobernadora Rocío Nahle García informó que el estado registra una elevada afluencia vehicular hacia Veracruz, lo que ha requerido coordinación permanente ...",
+   "fuente": "Noreste",
+   "fecha": "2026-12-21T01:30:00+00:00",
+   "categoria": "Región",
+   "url": "https://noreste.net/nota.php?id=7043575",
+   "imagen": "http://www.bing.com/th?id=ONUT.v8ESI_Ca4VoOlaKiXb-T1A&pid=News"
+  },
   {
    "titulo": "Vuelca tráiler cargado con cervezas en el tramo Cosamaloapan-Tuxtepec",
    "resumen": "Un tractocamión de doble semirremolque, cargado con cerveza, se salió de la cinta asfáltica y volcó este domingo en el kilómetro 94 de la Carretera Federal 175, a la altura de la desviación a ...",
@@ -297,69 +360,6 @@
    "categoria": "Región",
    "url": "https://www.eldictamen.mx/quiero-que-aqui-se-sienta-que-desde-ahora-la-cuenca-va-a-latir-con-fuerza-nuevamente-javier-herrera/",
    "imagen": ""
-  },
-  {
-   "titulo": "¡SENTENCIAN A SECUESTRADORES QUE OPERABAN EN COSAMALOAPAN!",
-   "resumen": "Un juez sentenció a seis integrantes de una banda de secuestradores que operaban en la región de Cosamaloapan, Saúl Jair “N” pasará 87 años y seis meses en prisión, en tanto Elías “N”, Alexander “N”, ...",
-   "fuente": "Notiver",
-   "fecha": "2026-12-11T10:01:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.notiver.com/sucesos/sentencian-a-secuestradores-que-operaban-en-cosamaloapan/",
-   "imagen": "http://www.bing.com/th?id=ONUT.I3zoJIAt6JfXyhFOnUanXw&pid=News"
-  },
-  {
-   "titulo": "Sismo de magnitud 3.6 sacude al suroeste de Isla, Veracruz",
-   "resumen": "El Servicio Sismológico Nacional registró un movimiento telúrico en el estado de Veracruz durante la madrugada.",
-   "fuente": "El Heraldo de México",
-   "fecha": "2026-12-11T06:03:00+00:00",
-   "categoria": "Región",
-   "url": "https://heraldodemexico.com.mx/nacional/2026/12/11/sismo-de-magnitud-36-en-isla-veracruz-hoy-11-de-diciembre-de-2026-2931155.html",
-   "imagen": "http://www.bing.com/th?id=ONUT.xrShKBBeQ9WX2Ub8AodNbw&pid=News"
-  },
-  {
-   "titulo": "BITÁCORA POLÍTICA | El apellido Herrera busca espacio en la sucesión",
-   "resumen": "Este jueves 10 de diciembre, a las 13:00 horas, en el auditorio del SUTERM de Cosamaloapan, Javier Herrera Borunda rendirá su segundo informe de labores como diputado federal. Un acto que, más allá de ...",
-   "fuente": "Formato Siete",
-   "fecha": "2026-12-10T13:36:00+00:00",
-   "categoria": "Región",
-   "url": "https://formato7.com/2026/12/10/bitacora-politica-el-apellido-herrera-busca-espacio-en-la-sucesion/",
-   "imagen": "http://www.bing.com/th?id=ONUT.7NbWyEYjN3iUQ0jwgu9Skg&pid=News"
-  },
-  {
-   "titulo": "Lluvias torrenciales y rachas de hasta 110 km/h ponen en alerta a Oaxaca y Veracruz; prevén afectaciones en la Cuenca del Papaloapan",
-   "resumen": "➡️ Las precipitaciones podrían provocar inundaciones, deslaves, encharcamientos y el incremento en los niveles de ríos y arroyos. ➡️ Una masa de aire frío reforzará el evento de “Norte”, ocasionando d ...",
-   "fuente": "El Piñero",
-   "fecha": "2026-12-10T10:18:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.elpinero.mx/lluvias-torrenciales-y-rachas-de-hasta-110-km-h-ponen-en-alerta-a-oaxaca-y-veracruz-preven-afectaciones-en-la-cuenca-del-papaloapan/",
-   "imagen": "http://www.bing.com/th?id=ONUT.OLFI25ENDBZFFoiydiipPQ&pid=News"
-  },
-  {
-   "titulo": "Sismo de magnitud 3.6 sacude la región de Cosamaloapan, Veracruz",
-   "resumen": "El movimiento telúrico fue registrado durante la madrugada de este jueves por el Servicio Sismológico Nacional.",
-   "fuente": "El Heraldo de México",
-   "fecha": "2026-12-10T06:25:00+00:00",
-   "categoria": "Región",
-   "url": "https://heraldodemexico.com.mx/nacional/2026/12/10/sismo-de-magnitud-36-en-cosamaloapan-veracruz-hoy-10-de-diciembre-de-2026-2930632.html",
-   "imagen": "http://www.bing.com/th?id=ONUT.cf4ek_lwbVevcHd1hrg5Zw&pid=News"
-  },
-  {
-   "titulo": "Tlacotalpan conmemora 40 años como Zona de Monumentos Históricos",
-   "resumen": "El municipio de Tlacotalpan conmemora este 10 de diciembre el 40 aniversario de su declaratoria como Zona de Monumentos Históricos, reconocimiento publicado en el Diario Oficial de la Federación el 10 ...",
-   "fuente": "Formato Siete",
-   "fecha": "2026-12-10T03:36:00+00:00",
-   "categoria": "Región",
-   "url": "https://formato7.com/2026/12/10/tlacotalpan-conmemora-40-anos-como-zona-de-monumentos-historicos/",
-   "imagen": "http://www.bing.com/th?id=ONUT.D5xAIJ1mFsFQgrYX5GaA3g&pid=News"
-  },
-  {
-   "titulo": "Javier Herrera, el jueves, en casa",
-   "resumen": "*DE PRIMERA MANO / Por Omar Zúñiga / Este jueves, a las 13:00 horas, en el auditorio del SUTERM de Cosamaloapan, Javier Herrera Borunda rendirá su segu ...",
-   "fuente": "billieparkernoticias.com",
-   "fecha": "2026-12-10T01:56:00+00:00",
-   "categoria": "Región",
-   "url": "https://billieparkernoticias.com/javier-herrera-el-jueves-en-casa/",
-   "imagen": "http://www.bing.com/th?id=ONUT.2tfPogyYuTcurZyoBPw4iw&pid=News"
   }
  ]
 }
