@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-21T00:06:30.842307+00:00",
+ "actualizado": "2026-12-21T09:55:53.942636+00:00",
  "noticias": [
+  {
+   "titulo": "Vuelca tráiler cargado con cervezas en el tramo Cosamaloapan-Tuxtepec",
+   "resumen": "Un tractocamión de doble semirremolque, cargado con cerveza, se salió de la cinta asfáltica y volcó este domingo en el kilómetro 94 de la Carretera Federal 175, a la altura de la desviación a ...",
+   "fuente": "Imagen de Veracruz",
+   "fecha": "2026-12-20T16:31:00+00:00",
+   "categoria": "Región",
+   "url": "https://imagendeveracruz.mx/policiaca/vuelca-trailer-cargado-con-cervezas-en-el-tramo-cosamaloapantuxtepec-20261220-0054.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.owRtnnPbsBmXz2E5u0hzwg&pid=News"
+  },
   {
    "titulo": "Se incendia vehículo en la autopista La Tinaja-Cosamaloapan",
    "resumen": "AGENCIA Cosamaloapan, Ver.- Un vehículo se incendió sobre la autopista La Tinaja-Cosamaloapan, a la altura del kilómetro 4+500, en dirección de norte a sur, con rumbo a Cosamaloapan. El reporte ...",
@@ -9,6 +18,15 @@
    "categoria": "Región",
    "url": "https://www.elbuentono.com.mx/se-incendia-vehiculo-en-la-autopista-la-tinaja-cosamaloapan/",
    "imagen": "http://www.bing.com/th?id=ONUT.AH5tqYc8tYo69J4Dmghf1A&pid=News"
+  },
+  {
+   "titulo": "Aviso especial en Veracruz por frente frío 13 y masa polar",
+   "resumen": "El reforzamiento de la masa de aire polar asociada al frente frío número 13 mantendrá este sábado 19 de diciembre el ambiente fresco a frío ...",
+   "fuente": "El Dictamen",
+   "fecha": "2026-12-19T11:34:00+00:00",
+   "categoria": "Región",
+   "url": "https://www.eldictamen.mx/aviso-especial-en-veracruz-por-frente-frio-13-y-masa-polar/",
+   "imagen": "https://www.eldictamen.mx/wp-content/uploads/2026/12/masa-polar-veracruz-1200x675.webp"
   },
   {
    "titulo": "Frente frío 13 golpea a Veracruz: lluvias de hasta 70 mm y frío de 3 °C",
@@ -342,24 +360,6 @@
    "categoria": "Región",
    "url": "https://billieparkernoticias.com/javier-herrera-el-jueves-en-casa/",
    "imagen": "http://www.bing.com/th?id=ONUT.2tfPogyYuTcurZyoBPw4iw&pid=News"
-  },
-  {
-   "titulo": "DE PRIMERA MANO | Javier Herrera, el jueves, en casa",
-   "resumen": "Por Omar Zúñiga Este jueves, a las 13:00 horas, en el auditorio del SUTERM de Cosamaloapan, Javier Herrera Borunda rendirá su segundo informe de labores como diputado federal. En el papel, es un trámi ...",
-   "fuente": "Formato Siete",
-   "fecha": "2026-12-09T13:31:00+00:00",
-   "categoria": "Región",
-   "url": "https://formato7.com/2026/12/09/de-primera-mano-javier-herrera-el-jueves-en-casa/",
-   "imagen": "https://formato7.com/wp-content/uploads/2026/12/ChatGPT-Image-12-jul-2026-10_19_41-p.m.png"
-  },
-  {
-   "titulo": "Viene otro golpe de norte!; rachas violentas y lluvias intensas amenazan a Veracruz",
-   "resumen": "Boca del Río | El frente frío número 11 será reforzado por una nueva masa de aire frío, lo que ocasionará lluvias de fuertes a intensas ...",
-   "fuente": "xeu noticias",
-   "fecha": "2026-12-09T12:34:00+00:00",
-   "categoria": "Región",
-   "url": "https://xeu.mx/boca-del-rio/1443212/viene-otro-golpe-de-norte-rachas-violentas-y-lluvias-intensas-amenazan-a-veracruz",
-   "imagen": "http://www.bing.com/th?id=ONUT.orehFF3H7shupoLzSYUpAA&pid=News"
   }
  ]
 }
