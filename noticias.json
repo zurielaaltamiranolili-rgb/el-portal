@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-22T02:29:31.474952+00:00",
+ "actualizado": "2026-12-22T09:43:13.033978+00:00",
  "noticias": [
+  {
+   "titulo": "Entre operativos y cancelaciones la gira de Dani Flow en la Cuenca del Papaloapan",
+   "resumen": "22/12/2026 *Le toca hasta la incursión de las autoridades en el antro donde cantaba en Loma Bonita Rodrigo Barranco Déctor Veracruz, ...",
+   "fuente": "urbisveracruz",
+   "fecha": "2026-12-21T18:11:00+00:00",
+   "categoria": "Región",
+   "url": "https://urbisveracruz.com.mx/es/article/22015/entre-operativos-y-cancelaciones-la-gira-de-dani-flow-en-la-cuenca-del-papaloapan",
+   "imagen": "http://www.bing.com/th?id=ONUT.ToAiy6X4CUp8PPYb_bPvhQ&pid=News"
+  },
   {
    "titulo": "Caseta de Cosamaloapan: falla eléctrica dejó varados a cientos de automovilistas",
    "resumen": "La gobernadora Rocío Nahle confirmó que una avería técnica paralizó el cobro y generó filas de más de 20 kilómetros, obligando a liberar el tránsito.",
@@ -63,6 +72,15 @@
    "categoria": "Seguridad",
    "url": "https://www.masnoticias.mx/nahle-reporta-hoteles-llenos-y-trafico-intenso-en-carreteras-de-veracruz/",
    "imagen": "http://www.bing.com/th?id=ONUT.qhg8CtoAMQd0-0MDbolXMA&pid=News"
+  },
+  {
+   "titulo": "Protección Civil activa Alerta Gris por norte en Veracruz antes de Navidad 2026; pronostico señala rachas de hasta 100 km/h",
+   "resumen": "El frente frío número 14 y su masa ártica provocarán un evento de Norte, lluvias, oleaje de hasta cuatro metros y un descenso marcado de las temperaturas ...",
+   "fuente": "Imagen de Veracruz",
+   "fecha": "2026-12-21T07:16:00+00:00",
+   "categoria": "Región",
+   "url": "https://imagendeveracruz.mx/veracruz/proteccion-civil-activa-alerta-gris-por-norte-en-veracruz-antes-de-navidad-2026-pronostico-senala-rachas-de-hasta-100-kmh-20261221-0031.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.h35TAbwZgMOUSa-QI40JrQ&pid=News"
   },
   {
    "titulo": "Suspenden cobro de peaje en la caseta de Cosamaloapan",
@@ -342,24 +360,6 @@
    "categoria": "Región",
    "url": "https://lasillarota.com/veracruz/estado/2026/12/15/buscan-a-armando-desaparecido-desde-hace-19-dias-en-cosamaloapan-541882.html",
    "imagen": "http://www.bing.com/th?id=ONUT.E5tgyZ7tLgdO8sBFuwGmvw&pid=News"
-  },
-  {
-   "titulo": "Clima en Veracruz hoy: pronóstico por región, lluvias y alertas",
-   "resumen": "Clima en Veracruz hoy y mañana: puerto, Xalapa, montañas y sur. Lluvias, temperaturas y alertas de Protección Civil, actualizado todos los días.",
-   "fuente": "e-veracruz",
-   "fecha": "2026-12-14T19:00:00+00:00",
-   "categoria": "Región",
-   "url": "https://e-veracruz.mx/estado/clima-veracruz",
-   "imagen": "http://www.bing.com/th?id=ONUT.jmuMhiGTjzD9ArCr3bSizg&pid=News"
-  },
-  {
-   "titulo": "Sheinbaum alerta por Norte y lluvias intensas en Veracruz y otros 6 estados por frente frío 12",
-   "resumen": "La presidenta advirtió que el sistema frontal provocará precipitaciones fuertes en Veracruz y otros seis estados este lunes y martes ...",
-   "fuente": "Imagen de Veracruz",
-   "fecha": "2026-12-14T16:59:00+00:00",
-   "categoria": "Región",
-   "url": "https://imagendeveracruz.mx/estado/sheinbaum-alerta-por-norte-y-lluvias-intensas-en-veracruz-y-otros-6-estados-por-frente-frio-12-20261214-0102.html",
-   "imagen": "http://www.bing.com/th?id=ONUT.GultGf6tUShvnpM8fhNbyg&pid=News"
   }
  ]
 }
