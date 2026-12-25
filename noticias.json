@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-25T00:58:57.487560+00:00",
+ "actualizado": "2026-12-25T09:42:23.040645+00:00",
  "noticias": [
+  {
+   "titulo": "Sismo de magnitud 3.9 sacude la región de Cosamaloapan en Veracruz",
+   "resumen": "El Servicio Sismológico Nacional reportó un movimiento telúrico al noroeste de la entidad veracruzana este jueves.",
+   "fuente": "El Heraldo de México",
+   "fecha": "2026-12-24T18:03:00+00:00",
+   "categoria": "Región",
+   "url": "https://heraldodemexico.com.mx/nacional/2026/12/24/sismo-magnitud-39-en-cosamaloapan-veracruz-hoy-24-de-diciembre-2026-2938084.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.a-LjGXA8rllqPIJExbk-fQ&pid=News"
+  },
   {
    "titulo": "Dos niños de 10 años y una mujer resultan lesionados tras choque en carretera de Cosamaloapan",
    "resumen": "Una camioneta habría provocado que el automóvil en el que viajaban saliera de la carretera; el conductor de la otra unidad escapó. Una mujer adulta también fue trasladada para recibir atención médica ...",
@@ -351,15 +360,6 @@
    "categoria": "Región",
    "url": "https://noreste.net/nota.php?id=7043575",
    "imagen": "http://www.bing.com/th?id=ONUT.v8ESI_Ca4VoOlaKiXb-T1A&pid=News"
-  },
-  {
-   "titulo": "Vuelca tráiler cargado con cervezas en el tramo Cosamaloapan-Tuxtepec",
-   "resumen": "Un tractocamión de doble semirremolque, cargado con cerveza, se salió de la cinta asfáltica y volcó este domingo en el kilómetro 94 de la Carretera Federal 175, a la altura de la desviación a ...",
-   "fuente": "Imagen de Veracruz",
-   "fecha": "2026-12-20T16:31:00+00:00",
-   "categoria": "Región",
-   "url": "https://imagendeveracruz.mx/policiaca/vuelca-trailer-cargado-con-cervezas-en-el-tramo-cosamaloapantuxtepec-20261220-0054.html",
-   "imagen": "http://www.bing.com/th?id=ONUT.owRtnnPbsBmXz2E5u0hzwg&pid=News"
   }
  ]
 }
