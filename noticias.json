@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T18:07:49.419145+00:00",
+ "actualizado": "2026-12-26T00:45:50.730297+00:00",
  "noticias": [
   {
    "titulo": "8 rutas de camiones que sí circulan hoy 25 de diciembre por calles de Veracruz y Boca del Río",
@@ -18,6 +18,15 @@
    "categoria": "Región",
    "url": "https://www.masnoticias.mx/ambiente-frio-con-probabilidad-de-lluvia-y-lloviznas-ligeras-veracruz/",
    "imagen": "http://www.bing.com/th?id=ONUT.xjBCnbrHe8H0D9le2mdq7w&pid=News"
+  },
+  {
+   "titulo": "¿No pasa el autobús que necesitas? Estas rutas de camiones urbanos no circulan HOY en Veracruz por Navidad 2026",
+   "resumen": "2026Este viernes 25 de diciembre se suspende el servicio de más de 10 recorridos de camiones en la zona conurbada ...",
+   "fuente": "Imagen de Veracruz",
+   "fecha": "2026-12-25T06:15:00+00:00",
+   "categoria": "Región",
+   "url": "https://imagendeveracruz.mx/veracruz/no-pasa-el-autobus-que-necesitas-estas-rutas-de-camiones-urbanos-no-circulan-hoy-en-veracruz-por-navidad-2026-20261225-0007.html",
+   "imagen": "http://www.bing.com/th?id=ONUT.GwxNASZn5C2NhSmf9KR12A&pid=News"
   },
   {
    "titulo": "Sismo de magnitud 3.9 sacude la región de Cosamaloapan en Veracruz",
@@ -351,15 +360,6 @@
    "categoria": "Seguridad",
    "url": "https://www.masnoticias.mx/nahle-reporta-hoteles-llenos-y-trafico-intenso-en-carreteras-de-veracruz/",
    "imagen": "http://www.bing.com/th?id=ONUT.qhg8CtoAMQd0-0MDbolXMA&pid=News"
-  },
-  {
-   "titulo": "Protección Civil activa Alerta Gris por norte en Veracruz antes de Navidad 2026; pronostico señala rachas de hasta 100 km/h",
-   "resumen": "El frente frío número 14 y su masa ártica provocarán un evento de Norte, lluvias, oleaje de hasta cuatro metros y un descenso marcado de las temperaturas ...",
-   "fuente": "Imagen de Veracruz",
-   "fecha": "2026-12-21T07:16:00+00:00",
-   "categoria": "Región",
-   "url": "https://imagendeveracruz.mx/veracruz/proteccion-civil-activa-alerta-gris-por-norte-en-veracruz-antes-de-navidad-2026-pronostico-senala-rachas-de-hasta-100-kmh-20261221-0031.html",
-   "imagen": "http://www.bing.com/th?id=ONUT.h35TAbwZgMOUSa-QI40JrQ&pid=News"
   }
  ]
 }
