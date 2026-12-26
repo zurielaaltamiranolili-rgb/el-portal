@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-26T17:10:07.352315+00:00",
+ "actualizado": "2026-12-26T21:14:35.357822+00:00",
  "noticias": [
+  {
+   "titulo": "Veracruz registró 40 proyectos fílmicos en el 2026, informa la Secretaría de Turismo",
+   "resumen": "Veracruz registró 40 proyectos fílmicos en 2026 y prepara casi 250 locaciones para atraer rodajes de cine, series y otras producciones audiovisuales.",
+   "fuente": "Jornada Veracruz",
+   "fecha": "2026-12-26T09:12:00+00:00",
+   "categoria": "Región",
+   "url": "https://jornadaveracruz.com.mx/veracruz-40-proyectos-filmicos-2026/",
+   "imagen": "https://jornadaveracruz.com.mx/wp-content/uploads/2026/12/p04b-avc.jpg"
+  },
   {
    "titulo": "8 rutas de camiones que sí circulan hoy 25 de diciembre por calles de Veracruz y Boca del Río",
    "resumen": "Aunque varias rutas suspendieron operaciones por Navidad, algunas unidades de transporte público sí circulan este jueves 25 de diciembre en Veracruz y Boca del Río.",
@@ -90,6 +99,15 @@
    "categoria": "Región",
    "url": "https://avcnoticias.com.mx/nochebuena-con-frio-y-norte-en-veracruz-podria-repuntar-el-domingo/",
    "imagen": "http://www.bing.com/th?id=ONUT.Bg1ilbI00QMBm9HzAyKITg&pid=News"
+  },
+  {
+   "titulo": "Invita SECVER a disfrutar de exposiciones durante las vacaciones en Veracruz, Boca del Río y Tlacotalpan",
+   "resumen": "La Secretaría de Cultura de Veracruz (SECVER) invita a disfrutar de la oferta artística de sus recintos culturales durante esta temporada vacacional, con exposiciones en el puerto de Veracruz, Boca de ...",
+   "fuente": "Noreste",
+   "fecha": "2026-12-24T03:00:00+00:00",
+   "categoria": "Cultura",
+   "url": "https://noreste.net/nota.php?id=7043690",
+   "imagen": "http://www.bing.com/th?id=ONUT.LEiixxxwA6_AUa2_Suwznw&pid=News"
   },
   {
    "titulo": "Camiones Ulúa en Veracruz: hasta esta hora darán servicio este jueves 24 de diciembre",
@@ -342,24 +360,6 @@
    "categoria": "Seguridad",
    "url": "https://www.elpinero.mx/volcadura-en-la-tinaja-cosamaloapan-deja-lesionados-reportan-posibles-fallecidos/",
    "imagen": "http://www.bing.com/th?id=ONUT.uXfYGt3SxCjQ8bnOzmytAQ&pid=News"
-  },
-  {
-   "titulo": "Choque y volcadura deja una mujer de la tercera edad lesionada",
-   "resumen": "EL BUEN TONO La Tinaja, Ver.- Un choque con volcadura registrado este lunes en la autopista Tinajas-Cosamaloapan, a la altura del lugar conocido como La Barahúnda, dejó una mujer de la tercera ...",
-   "fuente": "El Buen Tono",
-   "fecha": "2026-12-21T10:49:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.elbuentono.com.mx/choque-y-volcadura-deja-una-mujer-de-la-tercera-edad-lesionada/",
-   "imagen": "http://www.bing.com/th?id=ONUT.8rD67cnMOsQ5fbUp3SD7xw&pid=News"
-  },
-  {
-   "titulo": "Segunda tormenta invernal y frente frío 14 marcan el inicio del invierno; Oaxaca, Veracruz y la Cuenca del Papaloapan en vigilancia meteorológica",
-   "resumen": "➡️ Una vaguada atmosférica y las corrientes en chorro polar y subtropical favorecerán la formación de la segunda tormenta invernal de la temporada, con mayores efectos en el noroeste del país. ➡️ Pers ...",
-   "fuente": "El Piñero",
-   "fecha": "2026-12-21T09:49:00+00:00",
-   "categoria": "Región",
-   "url": "https://www.elpinero.mx/segunda-tormenta-invernal-y-frente-frio-14-marcan-el-inicio-del-invierno-oaxaca-veracruz-y-la-cuenca-del-papaloapan-en-vigilancia-meteorologica/",
-   "imagen": "http://www.bing.com/th?id=ONUT.mPyFdXQY8FuaBeL2mEVLJQ&pid=News"
   }
  ]
 }
